@@ -69,7 +69,7 @@ List of all skins currently available (alphabetical order)
 * Twilight Sparkle
 * Vinyl Scratch
 
-List of planned skins (alphabetical order)
+List of planned skins (alphabetical order) - (submissions accepted)
 * Apple Fritter
 * Button Mash
 * Daisy
