@@ -9,6 +9,11 @@ The general background, menu containers and Cutie Mark slot depend on Body.
 The edit background and the headers depend on Mane.  
 All glows depend on Glow (thanks Captain Obvious!).
 
+Some skins need or have effects applied when they're set.  
+List available at the end of this page.
+
+***
+
 List of all skins currently available (alphabetical order)
 * Adagio Dazzle
 * Aloe
@@ -86,7 +91,9 @@ List of planned skins (alphabetical order) - (submissions accepted)
 * Sapphire Shores
 * Screwy
 
-List of individual effects when some skins are used (submissions accepted)
+***
+
+List of effects when some skins are used (submissions accepted)
 * Derpy Hooves: _derped PlayMode icons_
 * Maud Pie: _"Mauded" PlayMode icons_
 * Rainbow Dash: _Rainbow headers_
