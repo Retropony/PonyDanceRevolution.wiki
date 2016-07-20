@@ -9,6 +9,7 @@ Some sound effects come from Trotmania 1 to 3 _**(NEED TO BE CHANGED)**_
 Musics:
 + **Title** Alex S. - Party With Pinkie
 + **Menu** SimGretina - Evil Enchantress (Instrumental)
++ **Profiles** TrancePonyBeat - Celestia's Sunrise Party
 + **Course** PhillyPu - Pinkie Pie Style
 + **Credits** Alex S. - Party With Pinkie WIP
 
