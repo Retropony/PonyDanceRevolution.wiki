@@ -68,3 +68,27 @@ This is the complete list of all skins available (alphabetical order)
 * Trixie Lulamoon
 * Twilight Sparkle
 * Vinyl Scratch
+
+List of planned skins (alphabetical order)
+* Apple Fritter
+* Button Mash
+* Daisy
+* Fancy Pants
+* Flash Sentry
+* Fleur de Lis
+* Flurry Heart
+* Gilda
+* Junebug
+* Lily Valley
+* Photo Finish
+* Pipsqueak
+* Roseluck
+* Sapphire Shores
+* Screwy
+
+List of individual effects when some skins are used (submissions accepted)
+* Derpy Hooves: _derped PlayMode icons_
+* Maud Pie: _"Mauded" PlayMode icons_
+* Rainbow Dash: _Rainbow headers_
+* Tree Hugger: _**planned**_
+* Trixie Lulamoon: _"Trixied" PlayMode icons_
