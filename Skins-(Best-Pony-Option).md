@@ -9,7 +9,7 @@ The general background, menu containers and Cutie Mark slot depend on Body.
 The edit background and the headers depend on Mane.  
 All glows depend on Glow (thanks Captain Obvious!).
 
-This is the complete list of all skins available (alphabetical order)
+List of all skins currently available (alphabetical order)
 * Adagio Dazzle
 * Aloe
 * Apple Bloom
