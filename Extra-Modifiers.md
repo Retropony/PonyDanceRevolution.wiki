@@ -19,8 +19,10 @@ Current Song Modifiers for Extra Stage:
 * 6 lives _(failimmediate,6 lives,battery)_
 * 5 lives _(failimmediate,5 lives,battery)_
 * 4 lives _(failimmediate,4 lives,battery)_
-* No modifier _(default)_ 
+* No modifier _(default)_
+
 ***
+
 Current Player Modifiers for Extra Extra Stage:
 * **Reverse** _(default,2x,reverse)_
 * Speed 1.5x _(default,1.5x)_
