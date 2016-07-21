@@ -25,6 +25,7 @@ Pony vectors:
 + biodegradablebox
 + Bluetech
 + Caliazian
++ Capt-Nemo
 + CassidyCreations
 + Checker-Pony
 + DashieSparkle
@@ -38,6 +39,7 @@ Pony vectors:
 + KingDark0001
 + koolfrood
 + kysss90
++ Kyute-Kitsune
 + lilcinnamon
 + Luckreza8
 + Makintosh91
@@ -50,12 +52,14 @@ Pony vectors:
 + Sairoch
 + scourge707
 + Scrimpeh
++ ShaddyShad
 + SilverVectors
 + sircinnamon
 + SketchMCreations
 + SolusJBJ
 + Synch-Anon
 + TheBossCamacho
++ Turbo740
 + Vector-Brony
 + Vectorized Unicorn
 + xxxthehtfgodxx
