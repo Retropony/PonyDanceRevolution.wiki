@@ -93,7 +93,8 @@ List of planned skins (alphabetical order) - (submissions accepted)
 * Saffron Masala
 * Sapphire Shores
 * Sassy Saddles
-* Screwy
+* Screw Loose
+* Screwball
 * Spoiled Rich
 * Sweet Biscuit
 * Twilight Velvet
