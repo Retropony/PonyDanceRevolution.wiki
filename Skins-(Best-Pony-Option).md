@@ -85,11 +85,18 @@ List of planned skins (alphabetical order) - (submissions accepted)
 * Gilda
 * Junebug
 * Lily Valley
+* Mrs. Shy
+* Night Light
 * Photo Finish
 * Pipsqueak
 * Roseluck
+* Saffron Masala
 * Sapphire Shores
+* Sassy Saddles
 * Screwy
+* Spoiled Rich
+* Sweet Biscuit
+* Twilight Velvet
 
 ***
 
