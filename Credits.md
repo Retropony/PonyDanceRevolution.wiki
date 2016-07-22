@@ -29,6 +29,7 @@ Pony vectors:
 + CassidyCreations
 + Checker-Pony
 + DashieSparkle
++ DecPrincess
 + DjDavid98
 + DragonMaster137
 + Durpy
@@ -53,6 +54,7 @@ Pony vectors:
 + scourge707
 + Scrimpeh
 + ShaddyShad
++ ShellToon
 + SilverVectors
 + sircinnamon
 + SketchMCreations
@@ -63,5 +65,6 @@ Pony vectors:
 + Vector-Brony
 + Vectorized Unicorn
 + xxxthehtfgodxx
++ Yanoda
 + Zacatron94
 + zziccardi
