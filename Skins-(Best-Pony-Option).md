@@ -14,7 +14,7 @@ List available at the end of this page.
 
 ***
 
-List of all skins currently available (alphabetical order)
+List of the 82 skins currently available (alphabetical order)
 * Adagio Dazzle
 * Aloe
 * Apple Bloom
@@ -97,7 +97,7 @@ List of all skins currently available (alphabetical order)
 * Twilight Velvet
 * Vinyl Scratch
 
-List of planned skins (alphabetical order) - (submissions accepted)
+List of 51 planned skins (alphabetical order) - (submissions accepted)
 * Allie Way
 * Amethyst Star
 * Apple Strudel
