@@ -18,11 +18,13 @@ List of all skins currently available (alphabetical order)
 * Adagio Dazzle
 * Aloe
 * Apple Bloom
+* Apple Fritter
 * Applejack
 * Aria Blaze
 * Babs Seed
 * Berry Punch
 * BonBon
+* Button Mash
 * Carrot Top
 * Cheerilee
 * Cheese Sandwich
@@ -31,15 +33,23 @@ List of all skins currently available (alphabetical order)
 * Cloudchaser
 * Coco Pommel
 * Coloratura (Normal and Countess versions)
+* Daisy
 * Daring Do
 * Derpy Hooves
 * Diamond Tiara
 * Double Diamond
 * Dr. Hooves
+* Fancy Pants
+* Flash Sentry
 * Fleetfoot
+* Fleur de Lis
 * Flitter
+* Flurry Heart
 * Fluttershy
+* Gilda
+* Junebug
 * Lightning Dust
+* Lily Valley
 * Limestone Pie
 * Lotus Blossom
 * Lyra Heartstrings
@@ -47,57 +57,98 @@ List of all skins currently available (alphabetical order)
 * Maud Pie
 * Minuette
 * Moondancer
+* Mrs. Shy
 * Night Glider
+* Night Light
 * Nightmare Moon
 * Nurse Redheart
 * Octavia Melody
 * Party Favor
+* Photo Finish
 * Pinkie Pie
+* Pipsqueak
 * Princess Cadance
 * Princess Celestia
 * Princess Luna
 * Queen Chrysalis
 * Rainbow Dash
 * Rarity
+* Roseluck
+* Saffron Masala
+* Sapphire Shores
+* Sassy Saddles
 * Scootaloo
+* Screw Loose
+* Screwball
 * Shining Armor
 * Silver Spoon
 * Soarin
 * Sonata Dusk
 * Spitfire
+* Spoiled Rich
 * Starlight Glimmer
 * Sugar Belle
 * Sunset Shimmer
+* Sweet Biscuit
 * Sweetie Belle
 * Tree Hugger
 * Trixie Lulamoon
 * Twilight Sparkle
+* Twilight Velvet
 * Vinyl Scratch
 
 List of planned skins (alphabetical order) - (submissions accepted)
-* Apple Fritter
-* Button Mash
-* Daisy
-* Fancy Pants
-* Flash Sentry
-* Fleur de Lis
-* Flurry Heart
-* Gilda
-* Junebug
-* Lily Valley
-* Mrs. Shy
-* Night Light
-* Photo Finish
-* Pipsqueak
-* Roseluck
-* Saffron Masala
-* Sapphire Shores
-* Sassy Saddles
-* Screw Loose
-* Screwball
-* Spoiled Rich
-* Sweet Biscuit
-* Twilight Velvet
+* Allie Way
+* Amethyst Star
+* Apple Strudel
+* Aunt Applesauce
+* Aunt Orange
+* Big Macintosh
+* Blossomforth
+* Braeburn
+* Bulk Biceps
+* Caramel
+* Carrot Cake
+* Cherry Berry
+* Cloudy Quartz
+* Cupcake
+* Featherweight
+* Fiddlesticks
+* Filthy Rich
+* Flam
+* Flim
+* Flutterbat
+* Granny Smith
+* Hoity Toity
+* Ignerous Rock
+* Jet Set
+* Lemon Heart
+* Mayor Mare
+* Ms. Harshwinny
+* Noteworthy
+* OC: Button's Mom
+* OC: Fausticorn
+* OC: Wildfire
+* Peachbottom
+* Prim Hemline
+* Prince Blueblood
+* Raindrops
+* Sea Swirl
+* Silver Shill
+* Silver Star
+* Snails
+* Snips
+* Strike
+* Suri Polomare
+* Thunderlane
+* Toe Tapper
+* Torch Song
+* Trenderhoof
+* Twinkleshine
+* Twist
+* Uncle Orange
+* Upper Crust
+* Zecora
 
 ***
 
