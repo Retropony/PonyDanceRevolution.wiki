@@ -10,6 +10,7 @@ Musics:
 + **Title** Alex S. - Party With Pinkie
 + **Menu** SimGretina - Evil Enchantress (Instrumental)
 + **Profiles** TrancePonyBeat - Celestia's Sunrise Party
++ **Evaluation** RuqyoHighsong - Love Is In Bloom (Ambient Mix)
 + **Course** PhillyPu - Pinkie Pie Style
 + **Credits** Alex S. - Party With Pinkie WIP
 
