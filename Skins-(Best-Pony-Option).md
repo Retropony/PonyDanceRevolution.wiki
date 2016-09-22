@@ -118,11 +118,13 @@ List of 51 planned skins (alphabetical order) - (submissions accepted)
 * Flam
 * Flim
 * Flutterbat
+* Gabriella
 * Granny Smith
 * Hoity Toity
 * Ignerous Rock
 * Jet Set
 * Lemon Heart
+* Lipstick Vanity
 * Mayor Mare
 * Ms. Harshwinny
 * Noteworthy
@@ -130,6 +132,7 @@ List of 51 planned skins (alphabetical order) - (submissions accepted)
 * OC: Fausticorn
 * OC: Wildfire
 * Peachbottom
+* Petunia Paleo
 * Prim Hemline
 * Prince Blueblood
 * Raindrops
